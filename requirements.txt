@@ -1,0 +1,19 @@
+# Sistema de Búsqueda de Rutas de Emergencia
+# Dependencias del proyecto
+
+# Core dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+networkx>=3.0
+
+# Geospatial
+osmnx>=1.9.0
+geopandas>=0.14.0
+shapely>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+folium>=0.14.0
+
+# Utilities
+requests>=2.31.0
